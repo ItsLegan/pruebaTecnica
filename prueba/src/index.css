@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Clases reutilizables para mantener el JSX limpio.
+   Paleta: azul oscuro (blue-950) y morado (violet-600). */
+@layer components {
+  .tarjeta {
+    @apply rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200;
+  }
+
+  .titulo-pagina {
+    @apply mb-6 text-2xl font-bold text-blue-950;
+  }
+
+  .etiqueta {
+    @apply mb-1 block text-sm font-medium text-slate-700;
+  }
+
+  .campo {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-200;
+  }
+
+  .mensaje-error {
+    @apply mt-1 text-xs text-red-600;
+  }
+
+  .boton-primario {
+    @apply cursor-pointer rounded-lg bg-violet-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .boton-secundario {
+    @apply cursor-pointer rounded-lg bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .boton-peligro {
+    @apply cursor-pointer rounded-lg bg-red-50 px-4 py-2 text-sm font-medium text-red-600 transition hover:bg-red-100 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .celda-cabecera {
+    @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+  }
+
+  .celda {
+    @apply px-4 py-3 text-sm text-slate-700;
+  }
+}
